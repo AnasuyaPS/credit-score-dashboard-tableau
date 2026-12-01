@@ -30,7 +30,7 @@ How can Tableau be used to identify which customer behaviours and financial char
 **Interactivity:** navigation buttons on every page, Age Band filter (Pages 1 and 3), Occupation filter (Pages 2 and 4), Credit Score filter (Page 4).
 
 ## Screenshots
-![Overview](1_overview.png)
+![Overview](screenshots/1_overview.png)
 ![Financial Profile](screenshots/2_financial_profile.png)
 ![Repayment Behaviour](screenshots/3_repayment_behaviour.png)
 ![Credit Utilization](screenshots/4_credit_utilization.png)
