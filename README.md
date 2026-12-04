@@ -4,7 +4,7 @@ An interactive 4-page Tableau dashboard that explains what separates **Poor**, *
 
 ## Links
 - **Tableau Public dashboard:** https://public.tableau.com/app/profile/anasuya.shivamath/viz/PaisabazaarCreditScoreAnalysisDashboard/Overview
-- **Presentation video:** 
+- **Presentation video:** https://youtu.be/dDtZVIXhCLY
 
 ## Objective
 How can Tableau be used to identify which customer behaviours and financial characteristics drive Poor, Standard and Good credit scores, so risk monitoring and product targeting can be prioritised?
